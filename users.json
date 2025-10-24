@@ -1,0 +1,17 @@
+[
+  {
+    "email": "admin@example.com",
+    "password": "adminpassword",
+    "role": "admin"
+  },
+  {
+    "email": "group@example.com",
+    "password": "grouppassword",
+    "role": "group"
+  },
+  {
+    "email": "local@example.com",
+    "password": "localpassword",
+    "role": "local"
+  }
+]
